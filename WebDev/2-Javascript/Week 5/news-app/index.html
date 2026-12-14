@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Lobster|Open+Sans"
+    />
+    <link rel="stylesheet" href="styles.scss" />
+    <title>Simple News App</title>
+  </head>
+  <body>
+    <header class="d-flex flex-wrap align-items-center gap-3 p-3">
+      <h1 class="mb-0">Top Headlines</h1>
+      <form id="news-search" role="search">
+        <label class="visually-hidden" for="news-keywords">Search articles</label>
+        <input
+          class="form-control"
+          id="news-keywords"
+          type="search"
+          placeholder="Search by keyword"
+          aria-controls="news"
+        />
+      </form>
+    </header>
+    <div id="news"></div>
+    <script src="scripts.js" type="module"></script>
+  </body>
+</html>

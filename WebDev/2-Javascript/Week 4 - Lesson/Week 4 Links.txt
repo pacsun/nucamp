@@ -1,0 +1,86 @@
+https://eloquentjavascript.net/
+
+W3Schools - HTML DOM
+- https://www.w3schools.com/js/js_htmldom.asp
+W3Schools - JavaScript HTML DOM Navigation
+- https://www.w3schools.com/js/js_htmldom_navigation.asp
+W3Schools - JavaScript Events
+- https://www.w3schools.com/js/js_events.asp
+W3Schools - DOM Event Listeners
+- https://www.w3schools.com/js/js_htmldom_eventlistener.asp
+W3Schools - HTML DOM style property
+- https://www.w3schools.com/jsref/prop_html_style.asp
+W3Schools - HTML DOM Element Object Properties and Methods
+- https://www.w3schools.com/jsref/dom_obj_all.asp
+
+JavaScript Info - DOM nodes
+- https://javascript.info/dom-nodes
+JavaScript Info - Walking the DOM
+- https://javascript.info/dom-navigation
+JavaScript Info - Introduction to Browser Events
+- https://javascript.info/introduction-browser-events
+
+MDN - Introduction to the DOM
+- https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
+MDN - Node API
+- https://developer.mozilla.org/en-US/docs/Web/API/Node
+MDN - Introduction to Events
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events
+MDN -  Whitespace
+- https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Whitespace
+MDN - CSS Properties Reference
+- https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference
+
+
+Digital Ocean - How to Traverse the DOM
+- https://www.digitalocean.com/community/tutorials/how-to-traverse-the-dom
+DigitalOcean - Walking and Traversing the DOM with JavaScript
+- https://www.digitalocean.com/community/tutorials/how-to-traverse-the-dom
+
+Bootstrap JavaScript Documentation
+- https://getbootstrap.com/docs/5.2/getting-started/javascript/
+Bootstrap - JavaScript Carousel Methods
+- https://getbootstrap.com/docs/5.2/components/carousel/#methods
+
+
+JavaScript.info - Searching: getElement*, querySelector*
+- https://javascript.info/searching-elements-dom
+MDN - Document.getElementsByTagName()
+- https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementsByTagName
+MDN - Locating DOM nodes using selectors - querySelector() and querySelectorAll()
+- https://www.w3schools.com/jsref/prop_html_style.asp
+MDN - HTMLElement Properties
+- https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement#Properties
+W3Schools - HTML DOM createElement() method
+- https://www.w3schools.com/jsref/met_document_createelement.asp
+W3Schools - HTML DOM createTextNode() method
+- https://www.w3schools.com/jsref/met_document_createtextnode.asp
+W3Schools - HTML DOM insertBefore() method
+- https://www.w3schools.com/jsref/met_node_insertbefore.asp
+W3Schools - HTML DOM appendChild() method
+- https://www.w3schools.com/jsref/met_node_appendchild.asp
+MDN - Document.createElement()
+- https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement
+MDN - Document.createTextNode()
+- https://developer.mozilla.org/en-US/docs/Web/API/Document/createTextNode
+MDN - Node.insertBefore()
+- https://developer.mozilla.org/en-US/docs/Web/API/Node/insertBefore
+MDN - Node.appendChild()
+- https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild
+W3Schools - HTML DOM removeChild() method
+- https://www.w3schools.com/jsref/met_node_removechild.asp
+MDN - Node.removeChild()
+- https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild
+MDN - ChildNode.remove()
+- https://developer.mozilla.org/en-US/docs/Web/API/ChildNode/remove
+W3Schools - HTML DOM cloneNode() method
+- https://www.w3schools.com/jsref/met_node_clonenode.asp
+MDN - Node.cloneNode()
+- https://developer.mozilla.org/en-US/docs/Web/API/Node/cloneNode
+
+
+
+
+
+
+

@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InspireDesign Tool</title>
+  </head>
+  <style>
+    #container {
+      border: 2px solid #000;
+      margin: 20px;
+      min-height: 300px;
+    }
+  </style>
+  <body>
+    <h1>InspireDesign: Color Inspiration Tool</h1>
+    <p>
+      Welcome to the Color Inspiration Tool! Designers can use this tool to
+      generate fresh and unique color schemes for their projects. Simply click
+      the button below to generate a new color inspiration
+    </p>
+    <section>
+      <button id="colorBtn" class="btn" onclick="generateRandomColor()">
+        Change Color
+      </button>
+      <button class="btn resetBtn" onclick="resetText()">Reset color</button>
+    </section>
+    <section class="row row-content">
+      <div class="col-md-8 mx-auto">
+        <div id="container">
+          Color Code: <span id="colorCode">#FFFFFF</span>
+        </div>
+      </div>
+    </section>
+    <script>
+      const clrBtn = document.getElementById("colorBtn");
+      const clrCode = document.getElementById("colorCode");
+      const cntainer = document.getElementById("container");
+
+      clrBtn.addEventListener("mouseover", function () {
+        this.style.backgroundColor = "lightgreen";
+      });
+      clrBtn.addEventListener("mouseout", function () {
+        this.style.backgroundColor = "lightblue";
+      });
+
+      function resetText() {
+        clrCode.textContent = "#FFFFFF";
+        cntainer.style.backgroundColor = "#FFFFFF";
+      }
+      function generateRandomColor() {
+        let color = "#"; //"FFFFFF"
+        for (let i = 0; i < 6; i++) {
+          color = color + generateRandomNumber();
+        }
+        console.log(color);
+        clrCode.textContent = color;
+        cntainer.style.backgroundColor = color;
+      }
+
+      function generateRandomNumber() {
+        //Math.floor(Math.random() * (16 - min + 1)) + min;
+        let n = Math.floor(Math.random() * 16);
+        console.log(typeof n);
+        //let clr = "";
+        switch (n) {
+          case 10:
+            return "A";
+          case 11:
+            return "B";
+          case 12:
+            return "C";
+          case 13:
+            return "D";
+          case 14:
+            return "E";
+          case 15:
+            return "F";
+          default:
+            return n.toString();
+        }
+        //console.log(clr);
+        //return clr;
+      }
+    </script>
+  </body>
+</html>

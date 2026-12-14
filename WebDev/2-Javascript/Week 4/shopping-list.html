@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping List App</title>
+    <style>
+      ul {
+        list-style-type: "\2610 ";
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>My Shopping List</h1>
+    <form id="myForm">
+      <label for="item">Add an item:</label>
+      <input id="item" type="text" name="item" />
+      <button onClick="getItem()">Add</button>
+    </form>
+    <ul id="shoppingList">
+      <!-- list items will go into this ul via DOM manipulation -->
+    </ul>
+    <script>
+      // add your JavaScript code here
+      let shoplist = [];
+      const itemInput = document.getElementById("item");
+      const shoppingList = document.getElementById("shoppingList");
+      const item = itemInput.value;
+
+      function getItem() {
+        event.preventDefault();
+        console.log(item);
+        //console.log(shoppinglist.find(itemInput.value));
+        if (!shoplist.find((itm) => itm === itemInput.value)) {
+          //} else {
+          shoplist.push(itemInput.value);
+          shoplist.sort();
+        }
+        document.getElementById("myForm").reset();
+        console.log(shoplist);
+        removeList();
+        makeList();
+      }
+      function makeList() {
+        for (const itm of shoplist) {
+          const listItem = document.createElement("li");
+          listItem.textContent = itm;
+          listItem.addEventListener("click", removeItem);
+          shoppingList.appendChild(listItem);
+        }
+      }
+      function removeList() {
+        while (shoppingList.firstChild) {
+          shoppingList.removeChild(shoppingList.firstChild);
+        }
+      }
+      function removeItem(event) {
+        const evntItem = event.currentTarget.textContent;
+        console.log(shoplist.findIndex((itm) => itm === evntItem));
+        shoplist.splice(
+          shoplist.findIndex((itm) => itm === evntItem),
+          1,
+        );
+        console.log(shoplist);
+        removeList();
+        makeList();
+      }
+    </script>
+  </body>
+</html>

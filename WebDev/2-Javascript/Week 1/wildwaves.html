@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Wild Waves Aquatic Park</title>
+  </head>
+  <body>
+    <h1>Wild Waves Aquatic Park</h1>
+    <button type="button" onclick="buyTicket()">Purchase Attraction</button>
+    <script>
+      const WAVE_POOL_MIN_HEIGHT = 42; // in inches
+      const WATERSLIDE_MIN_HEIGHT = 48; // in inches
+      const LAZY_RIVER_MIN_HEIGHT = 36; // in inches
+      function buyTicket() {
+        const attractionType = prompt(
+          'Which attraction do you want to visit: type "wave" for wave pool, "water" for waterslide, or "river" for lazy river?',
+        );
+        const userHeight = prompt("What is your height in inches?");
+        const IsAdultAccompanying = prompt(
+          "Is adult accompanying a child? (yes/no)",
+        );
+        console.log("User's selected attraction is " + attractionType);
+        console.log("User's height is " + userHeight);
+        console.log("Is adult accompanying a child? " + IsAdultAccompanying);
+        const isAllowed = checkHeight(
+          attractionType,
+          userHeight,
+          IsAdultAccompanying,
+        );
+        if (isAllowed) {
+          alert(
+            "You are allowed to visit the " + attractionType + " attraction.",
+          );
+        } else {
+          alert(
+            "You are not allowed to visit the " +
+              attractionType +
+              " attraction due to height restrictions.",
+          );
+        }
+      }
+      function checkHeight(attractionType, userHeight, IsAdultAccompanying) {
+        if (attractionType === "wave") {
+          return (
+            userHeight >= WAVE_POOL_MIN_HEIGHT || IsAdultAccompanying === "yes"
+          );
+        } else if (attractionType === "water") {
+          return (
+            userHeight >= WATERSLIDE_MIN_HEIGHT || IsAdultAccompanying === "yes"
+          );
+        } else if (attractionType === "river") {
+          return (
+            userHeight >= LAZY_RIVER_MIN_HEIGHT || IsAdultAccompanying === "yes"
+          );
+        } else {
+          alert("Invalid attraction type.");
+          return false;
+        }
+      }
+    </script>
+  </body>
+</html>

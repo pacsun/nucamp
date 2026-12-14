@@ -1,0 +1,92 @@
+W3Schools - 
+- JavaScript Timing Events - https://www.w3schools.com/js/js_timing.asp
+- setTimeout() -  https://www.w3schools.com/jsref/met_win_settimeout.asp
+- clearTimeout() -  https://www.w3schools.com/jsref/met_win_cleartimeout.asp
+- setInterval() - https://www.w3schools.com/jsref/met_win_setinterval.asp
+- clearInterval() - https://www.w3schools.com/jsref/met_win_clearinterval.asp
+JavaScript.info - Scheduling: setTimeout() and setInterval() 
+- https://javascript.info/settimeout-setinterval
+MDN Guide: Concurrency model and the Event Loop
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop
+Understanding the JavaScript Call Stack
+- https://www.freecodecamp.org/news/understanding-the-javascript-call-stack-861e41ae61d4/
+Loupe: Visualizing the Event Loop
+- http://latentflip.com/loupe/
+What the heck is the event loop anyway? | Philip Roberts | JSConf EU
+- https://www.youtube.com/watch?embed=no&v=8aGhZQkoFbQ
+Callback Hell in JavaScript
+- http://callbackhell.com/
+JavaScript Promises: An Introduction
+- https://developers.google.com/web/fundamentals/primers/promises
+Promise chaining and error handling
+- https://javascript.info/promise-chaining
+Eloquent Javascript Chapter 11: Asynchronous Programming
+- https://eloquentjavascript.net/11_async.html
+MDN: Promise
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+W3Schools: JavaScript Async/Await
+- https://www.w3schools.com/js/js_async.asp
+JavaScript.info: Async/Await
+- https://javascript.info/async-await
+Video: JavaScript Async/Await Tutorial
+- https://www.youtube.com/watch?embed=no&v=V_Kr9OSfDeU
+MDN Web Docs: Async Function
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+MDN Web Docs: Await Operator
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await
+
+
+
+These are optional resources we recommend if you're hungry to learn more about JavaScript.
+Books
+You Don't Know JavaScript (YDKJS) (https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/README.md) - Written by an excellent JavaScript programmer, Kyle Simpson (aka @getify), this first edition of YDKJS is a free resource that describes every aspect of modern JavaScript is a pragmatic and approachable way. (If you find this resource valuable, consider purchasing the content to support the author. The second edition is available as a paid version.)
+
+For this week, some relevant sections of YDKJS are:
+
+YDKJS Variables-  https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/up%20%26%20going/ch2.md#variables
+YDKJS let keyword -https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/es6%20%26%20beyond/ch2.md#let-declarations
+YDKJS const keyword -https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/es6%20%26%20beyond/ch2.md#const-declarations
+YDKJS this & Object Prototypes -https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/this%20&%20object%20prototypes/README.md#you-dont-know-js-this--object-prototypes
+YDKJS - Arrow functions - https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/es6%20%26%20beyond/ch2.md#arrow-functions
+Another excellent resource to learn the JavaScript programming language is Eloquent JavaScript (EJ) (https://eloquentjavascript.net/). EJ(https://eloquentjavascript.net/) is also a free resource that the author graciously provides and maintains.
+
+Although a little buried, a relevant section of EJ is:
+
+EJ functions - https://eloquentjavascript.net/03_functions.html#h_XqQR5FlX+8
+Online Articles
+Overview of ES5 vs ES6
+https://codeburst.io/es5-vs-es6-with-example-code-9901fa0136fc
+
+Var, Let, Const
+https://hackernoon.com/js-var-let-or-const-67e51dbb716f
+
+More on Functions
+https://codeburst.io/javascript-functions-understanding-the-basics-207dbf42ed99
+
+More on Arrow Functions
+https://codeburst.io/javascript-arrow-functions-for-beginners-926947fc0cdc
+https://www.sitepoint.com/es6-arrow-functions-new-fat-concise-syntax-javascript/
+
+Scope and 'This'
+https://javascriptplayground.com/javascript-variable-scope-this/
+
+Arrow Functions & Lexical 'This'
+https://hackernoon.com/javascript-es6-arrow-functions-and-lexical-this-f2a3e2a5e8c4
+
+Callback Functions
+https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced
+
+Function Declarations vs Function Expressions (& Hoisting)
+https://medium.com/@mandeep1012/function-declarations-vs-function-expressions-b43646042052
+
+Hoisting
+https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
+
+Objects
+https://codeburst.io/various-ways-to-create-javascript-object-9563c6887a47
+
+Value vs. Reference
+https://codeburst.io/explaining-value-vs-reference-in-javascript-647a975e12a0
+
+Spread Operator & Rest Parameters
+https://javascript.info/rest-parameters-spread-operator
