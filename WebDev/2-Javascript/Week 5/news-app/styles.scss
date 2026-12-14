@@ -1,0 +1,44 @@
+$border-color: #070ab1;
+$color-mid: #5456bd;
+$body-font: "Open Sans", sans-serif;
+$header-font: "Lobster", cursive;
+
+h5 {
+  font-family: $body-font;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: $header-font;
+}
+#news {
+  border: none; //2px solid $border-color;
+  padding: 3px;
+}
+
+#newsModal {
+  .modal-header {
+    h3 {
+      background-color: $color-mid;
+      color: white;
+    }
+  }
+}
+
+.news-article {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.news-article-image {
+  width: min(35%, 300px);
+  height: auto;
+}
+
+.news-article-body {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

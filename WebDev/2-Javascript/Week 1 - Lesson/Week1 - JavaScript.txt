@@ -1,0 +1,93 @@
+https://eloquentjavascript.net/
+
+MDN - What is JavaScript?
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
+JavaScript.info - An Introduction to JavaScript
+- https://javascript.info/intro
+JavaScript.info - Variables
+- https://javascript.info/variables
+Codeburst.io - JavaScript: Var, Let, or Const?
+- https://codeburst.io/javascript-var-let-or-const-which-one-should-you-use-2fd521b050fa
+CodeAnalogies.com - A  Visual Guide to Understanding Variables in JavaScript
+- https://blog.codeanalogies.com/2017/12/20/a-visual-guide-to-understanding-the-sign-in-javascript/
+MDN - Data Types
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Data_types
+MDN - JavaScript Grammar and Types
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types
+MDN - JavaScript Guidelines (including naming conventions)
+- https://developer.mozilla.org/en-US/docs/MDN/Contribute/Guidelines/Code_guidelines/JavaScript
+Codeburst.io - JavaScript: Var, Let, or Const?
+- https://codeburst.io/javascript-var-let-or-const-which-one-should-you-use-2fd521b050fa
+CodeAnalogies.com - JavaScript Functions Explained by Making a Recipe
+- https://www.codeanalogies.com/javascript-functions-explained
+MDN - Function Declarations
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions#Function_declarations
+JavaScript.info - Function Declaration
+- https://javascript.info/function-basics#function-declaration
+W3Schools - JavaScript Functions
+- https://www.w3schools.com/js/js_functions.asp
+W3Schools - JavaScript Function Parameters
+- https://www.w3schools.com/js/js_function_parameters.asp
+JavaScript.info - Variables
+- https://javascript.info/variables
+Codeburst.io - JavaScript: Var, Let, or Const?
+- https://codeburst.io/javascript-var-let-or-const-which-one-should-you-use-2fd521b050fa
+W3Schools - JavaScript Functions
+- https://www.w3schools.com/js/js_functions.asp
+W3Schools - JavaScript Function Parameters
+- https://www.w3schools.com/js/js_function_parameters.asp
+W3Schools - HTML <script> src attribute
+- https://www.w3schools.com/tags/att_script_src.asp
+developers.google.com - Get Started with Running JavaScript in the Console
+- https://developers.google.com/web/tools/chrome-devtools/console/javascript
+DigitalOcean - How to use the JavaScript Developer Console
+- https://www.digitalocean.com/community/tutorials/how-to-use-the-javascript-developer-console
+JavaScript.info - Developer console
+- https://javascript.info/devtools
+W3Schools - JavaScript function Statement
+- https://www.w3schools.com/jsref/jsref_function.asp
+MDN - function declaration
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function
+W3Schools - JavaScript Operators Reference
+- https://www.w3schools.com/jsref/jsref_operators.asp
+JavaScript.info - Operators
+- https://javascript.info/operators
+MDN - Expressions and Operators
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators
+MDN - Operator Precedence
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence
+W3Schools - JavaScript Operators Reference
+- https://www.w3schools.com/jsref/jsref_operators.asp
+W3Schools - Comparison and Logical Operators
+- https://www.w3schools.com/js/js_comparisons.asp
+MDN - Comparison Operators
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators
+JavaScript.info - Logical Operators
+- https://javascript.info/logical-operators
+MDN - Logical Operators
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators
+Javascript.info - Comparisons
+- https://javascript.info/comparison
+Javascript.info - Logical Operators
+- https://javascript.info/logical-operators
+W3Schools - JavaScript Type Conversion Methods
+- https://www.w3schools.com/js/js_type_conversion.asp
+MDN - Truthy
+- https://developer.mozilla.org/en-US/docs/Glossary/Truthy
+MDN - Operator Precedence
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence
+MDN - if ... else
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else
+MDN - Making decisions in your code - conditionals
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/conditionals
+JavaScript.info - The if statement
+- https://javascript.info/ifelse#the-if-statement
+GeeksForGeeks - If / Else
+- https://www.geeksforgeeks.org/else-statement-javascript/
+W3Schools - JavaScript Switch Statement
+- https://www.w3schools.com/js/js_switch.asp
+JavaScript.info - The "switch" statement
+- https://javascript.info/switch
+MDN - Switch
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch
+

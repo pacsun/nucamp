@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>JSON Example</title>
+  </head>
+  <body>
+    <script type="text/javascript">
+      let companies = [
+        {
+          name: "Nucamp",
+          number_of_employees: 150,
+          CEO: "Ludo Fourrage",
+          glassdoorRating: 5.0,
+        },
+      ];
+      let companies_str = `[
+   {
+      "name": "Nucamp",
+      "number_of_employees": 150,
+      "CEO": "Ludo Fourrage",
+      "glassdoorRating": 5.0
+   },
+   {
+   "name": "Microsoft",
+   "number_of_employees": 150000,
+   "CEO": "Satya Nadella",
+   "glassdoorRating": 4.7
+}
+]`;
+      console.log("Companies array:", companies);
+      console.log(companies);
+
+      console.log(companies[0].name); // prints "Nucamp"
+      console.log(companies[0].CEO); // prints "Ludo Fourrage"
+
+      let companiesString = JSON.stringify(companies);
+      console.log(companiesString);
+
+      companies_str = JSON.parse(companies_str);
+
+      console.log(companies_str);
+      let companies_str_String = JSON.stringify(companies_str);
+      console.log(companies_str_String);
+    </script>
+  </body>
+</html>

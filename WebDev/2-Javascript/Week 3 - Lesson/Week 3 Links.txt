@@ -1,0 +1,90 @@
+https://eloquentjavascript.net/
+
+MDN Web Docs (Official Documentation): JavaScript Object Basics
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Basics
+MDN Web Docs (Official Documentation): Classes
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+MDN Web Docs (Official Documentation): Sub-classing with extends
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes#Sub_classing_with_extends
+MDN Web Docs (Official Documentation): Default Function Parameters
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters
+MDN Web Docs (Official Documentation): Working with JSON
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON
+MDN - JSON
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON
+MDN Web Docs (Official Documentation): Error handling, "try...catch"
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch
+MDN Web Docs (Official Documentation): Template Literals
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+MDN - this
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+MDN - Object initializer
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer
+MDN - Classes - Sub-classing with extends
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes#Sub_classing_with_extends
+MDN's Regular Expressions Guide - Learn more about Regular Expressions, a powerful tool for string validation.
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions
+MDN Web Docs - Loops and iteration - Understanding different types of loops, including the for loop.
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+
+
+W3Schools: JavaScript Objects
+- https://www.w3schools.com/js/js_objects.asp
+W3Schools: Template Literals
+- https://www.w3schools.com/js/js_string_templates.asp
+W3Schools: JavaScript Classes
+- https://www.w3schools.com/js/js_classes.asp
+W3Schools - Classes (scroll down to section on Inheritance)
+- https://www.w3schools.com/js/js_classes.asp
+W3Schools - The JavaScript This Keyword
+- https://www.w3schools.com/js/js_this.asp
+W3Schools - JavaScript Debugging
+- https://www.w3schools.com/js/js_debugging.asp
+W3Schools JavaScript Try...Catch - A beginner's guide to the try, catch, finally, and throw statements.
+- https://www.w3schools.com/js/js_errors.asp
+W3Schools - JavaScript String indexOf() Method - Tutorial on using the indexOf method to find the position of a specified value in a string.
+- https://www.w3schools.com/jsref/jsref_indexof.asp
+
+Javascript.info: Objects
+- https://javascript.info/object
+Javascript.info: This in Methods
+- https://javascript.info/object-methods#this-in-methods
+Javascript.info: Classes
+- http://javascript.info/class
+Javascript.info: Class Inheritance
+- https://javascript.info/class-inheritance
+JavaScript Error Object
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error
+JavaScript.info Error Handling - Detailed information about handling errors in JavaScript, including built-in and custom errors.
+- https://javascript.info/try-catch
+
+UI.dev: Understanding Prototypes and Inheritance in JavaScript
+- https://tylermcginnis.com/javascript-inheritance-and-the-prototype-chain/
+Digital Ocean: An Introduction to JSON
+- https://www.digitalocean.com/community/tutorials/an-introduction-to-json
+Medium: Introduction to JSON and RESTful APIs
+- https://dianabernardo.medium.com/introduction-to-json-and-restful-apis-coding-bootcamp-series-7ad6aa294c89#:~:text=A%20REST%20(REpresentational%20State%20Transfer,It%20follows%20six%20constraints%3A&text=Uniform%20Interface%20%E2%80%94%20this%20tells%20the,a%20document%2C%20image%20or%20other.
+SitePoint: Understanding Error Handling in JavaScript
+- https://www.sitepoint.com/proper-error-handling-javascript/
+Video: Object-oriented Programming in JavaScript: Made Super Simple
+- https://www.youtube.com/watch?embed=no&v=PFmuCDHHpwk
+Video: Learn JSON in 10 Minutes
+- https://www.youtube.com/watch?embed=no&v=iiADhChRriM
+
+
+
+Classes
+- https://learn.nucamp.co/mod/book/view.php?id=7009&chapterid=7012
+What Is This?
+- https://learn.nucamp.co/mod/book/view.php?id=6894&chapterid=6948
+Default Function Parameters
+- https://learn.nucamp.co/mod/book/view.php?id=7009&chapterid=7014
+You Don't Know JS: Scope & Closures - An in-depth guide to JavaScript scope and closures for more advanced understanding.
+- https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/scope%20%26%20closures/README.md
+Eloquent JS - The Secret Life of Objects
+- https://eloquentjavascript.net/06_object.html
+Codepen Practice - Template Literals
+- https://codepen.io/team/nucamp/pen/ExOMJJv?editors=0011
+Codepen Solution - Template Literals
+- https://codepen.io/team/nucamp/pen/LYXavod?editors=0012
+

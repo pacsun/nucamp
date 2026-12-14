@@ -1,0 +1,134 @@
+https://eloquentjavascript.net/
+
+W3Schools - JavaScript Assignment
+-https://www.w3schools.com/js/js_assignment.asp
+W3Schools - JavaScript Arithmetic 
+-https://www.w3schools.com/js/js_arithmetic.asp
+MDN - Assignment operators
+-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Assignment_Operators#Addition_assignment
+W3Schools - JavaScript while Statement
+- https://www.w3schools.com/jsref/jsref_while.asp
+JavaScript.info - Loops: while and for
+- https://javascript.info/while-for
+MDN - while
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while
+W3Schools - While Loop
+- https://www.w3schools.com/js/js_loop_while.asp
+JavaScript.Info - While and For Loops
+- https://javascript.info/while-for
+MDN - Loops and iteration - While statement
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration#while_statement
+Numberphile: The Golden Ratio (why it is so irrational)
+- https://www.youtube.com/watch?embed=no&v=sj8Sg8qnjOg
+Math is Fun: Fibonacci Sequence
+- https://www.mathsisfun.com/numbers/fibonacci-sequence.html
+W3Schools - For Loop
+- https://www.w3schools.com/js/js_loop_for.asp
+JavaScript.info - Loops - While and for
+- http://javascript.info/while-for
+MDN - for
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for
+MDN - Arrays
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Arrays
+JavaScript.info - Arrays
+- https://javascript.info/array
+W3Schools - JavaScript Arrays
+- https://www.w3schools.com/js/js_arrays.asp
+JavaScript.info - Arrays
+- https://javascript.info/array
+W3Schools - Array Methods
+- https://www.w3schools.com/js/js_array_methods.asp
+MDN - Global Objects - Array
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#
+JavaScript.info - Array
+- https://javascript.info/array
+W3Schools - JavaScript Array Methods
+- W3Schools - JavaScript Array Methods
+W3Schools - JavaScript Array Sort
+JavaScript.info - Array methods
+MDN - Array
+W3Schools - JavaScript Array Sort
+- https://www.w3schools.com/js/js_array_sort.asp
+JavaScript.info - Array methods
+- https://javascript.info/array-methods
+MDN - Array
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+JavaScript.info - Variable scope
+- https://javascript.info/closure
+FlavioCopes - JavaScript Scope
+- https://flaviocopes.com/javascript-scope/
+MDN - Math.random() and Math.floor()
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/floor
+MDN - For loop
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for
+JavaScript.info - Arrays
+- http://javascript.info/array
+W3Schools - JavaScript Array Reference
+- https://www.w3schools.com/jsref/jsref_obj_array.asp
+MDN Web Docs: Type Conversion: This page from Mozilla's comprehensive Web Docs explains type coercion and provides examples.
+- https://developer.mozilla.org/en-US/docs/Glossary/Type_coercion
+JavaScript Type Coercion Explained: An article from freeCodeCamp that explains JavaScript type coercion in an easy-to-understand manner.
+- https://www.freecodecamp.org/news/js-type-coercion-explained-27ba3d9a2839/
+JavaScript Equality Table: A very useful resource when dealing with type coercion during comparison operations.
+- https://dorey.github.io/JavaScript-Equality-Table/
+Eloquent JavaScript: Type Coercion: A relevant section in the online Eloquent JavaScript book.
+- https://eloquentjavascript.net/01_values.html#h_Mjj6u6sjq
+W3Schools - JavaScript For Of
+- https://www.w3schools.com/js/js_loop_forof.asp
+W3Schools - JavaScript Array map()
+- https://www.w3schools.com/jsref/jsref_map.asp
+W3Schools - JavaScript Array filter()
+- https://www.w3schools.com/jsref/jsref_filter.asp
+W3Schools - JavaScript Array find()
+- https://www.w3schools.com/jsref/jsref_find.asp
+W3Schools - JavaScript Array forEach()
+- https://www.w3schools.com/jsref/jsref_foreach.asp
+GeeksForGeeks - Ways of iterating over an array in JavaScript
+- https://www.geeksforgeeks.org/ways-iterating-array-javascript/
+W3Schools - For Loop
+- https://www.w3schools.com/js/js_loop_for.asp
+W3Schools - JavaScript Break and Continue
+- https://www.w3schools.com/js/js_break.asp 
+W3Schools - JavaScript random() method
+- https://www.w3schools.com/jsref/jsref_random.asp
+MDN - Function Declarations
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions#Function_declarations
+W3Schools - JavaScript Functions
+- https://www.w3schools.com/js/js_functions.asp
+W3Schools - JavaScript Function Parameters
+- https://www.w3schools.com/js/js_function_parameters.asp
+MDN - Hoisting
+- https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+MDN - Function Expressions
+- https://developer.mozilla.org/en-US/docs/web/JavaScript/Reference/Operators/function
+JavaScript.info - Function Expressions
+- https://javascript.info/function-expressions
+MDN - Arrow Functions
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+W3Schools - Arrow Function
+- https://www.w3schools.com/js/js_arrow_function.asp
+MDN - Arrow functions
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+MDN - Switch
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch
+MDN - If...Else
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else
+MDN - indexOf()
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf
+MDN - Math.random() and Math.floor()
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random
+MDN - if ... else
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else
+MDN - isNaN()
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/isNaN
+W3Schools - JavaScript while Statement
+- https://www.w3schools.com/jsref/jsref_while.asp
+W3Schools - JavaScript Assignment
+- https://www.w3schools.com/js/js_assignment.asp
+JavaScript.info - Function Declaration
+- https://javascript.info/function-basics#function-declaration
+JavaScript.info - Logical Operators
+- https://javascript.info/logical-operators
+Scotch.io - JavaScript Unary Operators
+- https://scotch.io/tutorials/javascript-unary-operators-simple-and-useful
+- 

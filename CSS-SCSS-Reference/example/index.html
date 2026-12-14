@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS and SCSS example | Trail notes</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <h1>Trail notes</h1>
+        <p>A responsive article with a review panel and a switchable accent.</p>
+      </div>
+    </header>
+    <main class="container">
+      <article class="article">
+        <img class="article-photo" src="trail.jpg" alt="A stop on the camping trail">
+        <div class="article-body">
+          <h2>Planning a campsite visit</h2>
+          <p>Check trail conditions, pack water, and allow enough time to return before dark.</p>
+          <p>Resize the window to see the image and text stack below the breakpoint.</p>
+        </div>
+      </article>
+      <section class="review-section">
+        <h2>Review the layout</h2>
+        <p>Try the accent switch or use Tab to inspect the keyboard focus treatment.</p>
+        <button class="accent-button" id="accent-button" type="button" aria-pressed="false">Change accent</button>
+        <a class="guide-link" href="../README.md">Read the reference manual</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <span>Nucamp style examples</span>
+        <span>Flexbox article, Sass review panel, and Grid footer</span>
+      </div>
+    </footer>
+    <script>
+      const accentButton = document.querySelector("#accent-button");
+      accentButton.addEventListener("click", () => {
+        const alternateAccent = document.body.classList.toggle("alternate-accent");
+        accentButton.setAttribute("aria-pressed", String(alternateAccent));
+      });
+    </script>
+  </body>
+</html>
